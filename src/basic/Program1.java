@@ -13,6 +13,7 @@ public class Program1 {
 		driver.manage().window().maximize();
 		driver.get("https://test-v2.tutree.com/");
 		driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(10));
+		driver.close();
 		
 		
 		
